@@ -7,7 +7,13 @@ parámetros explicados e imágenes del resultado.
 ## Índice
 
 <!-- AUTO:INICIO - no editar a mano, lo genera scripts/generar_indice.py -->
-_Todavía no hay proyectos._
+**1 proyecto(s)** · [Juegos de mesa](#juegos-de-mesa) (1)
+
+### Juegos de mesa
+
+| Vista | Proyecto | Descripción | Parámetros | Estado |
+|:---:|---|---|:---:|---|
+| <a href="proyectos/contador-carta-atril/"><img src="proyectos/contador-carta-atril/imagenes/contador-carta-atril.png" width="140"></a> | [**Contador de puntos con atril para carta**](proyectos/contador-carta-atril/)<br><sub>`contador-carta-atril.scad`</sub> | Atril para una carta USA (56 × 87 mm) enfundada con dos contadores de dos cifras (objetivo y puntos actuales) de ruedas decagonales con clic en cada número, pensado para que el resto de jugadores vea la puntuación.<br><sub>`juego de mesa` `contador` `puntuación` `carta` `atril` `ruedas`</sub> | 46 | Probado |
 <!-- AUTO:FIN -->
 
 ## Estructura del repositorio
